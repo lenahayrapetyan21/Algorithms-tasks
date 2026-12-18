@@ -16,7 +16,7 @@ def floyd_warshall(m):
                 if dp[i][k] + dp[k][j] < dp[i][j]:
                     dp[i][j] = -INF
                     nxt[i][j] = None
-    return dp, nx
+    return dp, nxt
 m = [
     [0, 4, 2, INF],
     [INF, 0, INF, 5],
